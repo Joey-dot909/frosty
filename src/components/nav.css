@@ -1,0 +1,105 @@
+/* Navbar container */
+nav {
+  position: sticky;
+  top: 0;
+  width: 80vw;
+  max-width: 1200px;
+  border-radius: 2em;
+  margin: 1em auto;
+  background: linear-gradient(to right, #2E073F, #5a2b6d, #8d5ca3);
+  padding: 0.8em 5vw;
+  box-shadow: 0 0.5em 1.5em rgba(0, 0, 0, 0.2);
+  z-index: 1000;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* Logo */
+.nav-logo img {
+  height: 4em;
+  width: auto;
+  border-radius: 50%;
+}
+
+/* Unordered list */
+nav ul {
+  display: flex;
+  align-items: center;
+  gap: 2vw;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+/* Links */
+nav ul li a {
+  text-decoration: none;
+  color: white;
+  font-size: 1.2em;
+  font-weight: bold;
+  transition: color 0.3s ease, transform 0.2s ease;
+  white-space: nowrap;
+}
+
+/* Hover effect */
+nav ul li a:hover {
+  color: #f4c542;
+  transform: scale(1.05);
+}
+
+/* Tablets */
+@media (max-width: 992px) {
+  nav {
+    width: 90vw;
+    padding: 1em 3vw;
+  }
+
+  nav ul li a {
+    font-size: 1.1em;
+  }
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+  nav {
+    flex-direction: column;
+    align-items: center;
+    width: 95vw;
+    border-radius: 1.5em;
+    padding: 1em 2vw;
+  }
+
+  .nav-logo img {
+    height: 2.5em;
+    margin-bottom: 0.8em;
+  }
+
+  nav ul {
+    flex-direction: column;
+    gap: 1em;
+  }
+
+  nav ul li a {
+    font-size: 1.2em;
+  }
+}
+
+/* Extra small devices */
+@media (max-width: 480px) {
+  nav {
+    width: 100%;
+    margin: 0;
+    border-radius: 0;
+  }
+
+  .nav-logo img {
+    height: 2em;
+  }
+
+  nav ul li a {
+    font-size: 1em;
+  }
+}
